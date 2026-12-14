@@ -220,8 +220,6 @@ I could not find source for libpcre.so.3, but I did find a binary package for Ub
 
 The source is created for debian, and I spent considerable time searching for this, but could not find it.
 
-```text
-
 ## Conclusion
 
 There is something about Ubuntu that makes the pcre2 regex engine run very fast. I have not yet figured out what that is.
